@@ -1,0 +1,248 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\ovni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:ovni.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\enemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:enemigo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\bloquedeenemigos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:bloquedeenemigos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\sprite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:sprite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\disparo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:disparo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\enemigo1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:enemigo1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\partida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:partida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\torredefensiva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:torredefensiva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\nave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:nave.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\juego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:juego.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\bienvenida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:bienvenida.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\enemigo3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:enemigo3.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|c:\\users\\raulb\\onedrive\\escritorio\\grado superior raul\\programacion\\tema 6\\entregables\\consoleinvadersraul\\enemigo2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2625013A-0B42-468D-A716-7C17E1860AE1}|ConsoleInvaders.csproj|solutionrelative:enemigo2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Juego.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Juego.cs",
+              "RelativeDocumentMoniker": "Juego.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Juego.cs",
+              "RelativeToolTip": "Juego.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:31:05.529Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Nave.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Nave.cs",
+              "RelativeDocumentMoniker": "Nave.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Nave.cs",
+              "RelativeToolTip": "Nave.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-02T20:43:14.809Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ovni.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Ovni.cs",
+              "RelativeDocumentMoniker": "Ovni.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Ovni.cs",
+              "RelativeToolTip": "Ovni.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:32:59.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Sprite.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Sprite.cs",
+              "RelativeDocumentMoniker": "Sprite.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Sprite.cs",
+              "RelativeToolTip": "Sprite.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwBkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:28:10.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAACgASIFiBQfwAUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:25:43.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TorreDefensiva.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\TorreDefensiva.cs",
+              "RelativeDocumentMoniker": "TorreDefensiva.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\TorreDefensiva.cs",
+              "RelativeToolTip": "TorreDefensiva.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wA4AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:33:23.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Partida.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Partida.cs",
+              "RelativeDocumentMoniker": "Partida.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Partida.cs",
+              "RelativeToolTip": "Partida.cs",
+              "ViewState": "AgIAAK4AAAAAAAAAAAAqwG4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:32:42.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BloqueDeEnemigos.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\BloqueDeEnemigos.cs",
+              "RelativeDocumentMoniker": "BloqueDeEnemigos.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\BloqueDeEnemigos.cs",
+              "RelativeToolTip": "BloqueDeEnemigos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:30:31.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Enemigo.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Enemigo.cs",
+              "RelativeDocumentMoniker": "Enemigo.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Enemigo.cs",
+              "RelativeToolTip": "Enemigo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:28:35.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Disparo.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Disparo.cs",
+              "RelativeDocumentMoniker": "Disparo.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Disparo.cs",
+              "RelativeToolTip": "Disparo.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAkwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:32:03.913Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Enemigo1.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Enemigo1.cs",
+              "RelativeDocumentMoniker": "Enemigo1.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Enemigo1.cs",
+              "RelativeToolTip": "Enemigo1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:29:18.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Bienvenida.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Bienvenida.cs",
+              "RelativeDocumentMoniker": "Bienvenida.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Bienvenida.cs",
+              "RelativeToolTip": "Bienvenida.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:27:31.053Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Enemigo3.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Enemigo3.cs",
+              "RelativeDocumentMoniker": "Enemigo3.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Enemigo3.cs",
+              "RelativeToolTip": "Enemigo3.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:30:00.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Enemigo2.cs",
+              "DocumentMoniker": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Enemigo2.cs",
+              "RelativeDocumentMoniker": "Enemigo2.cs",
+              "ToolTip": "C:\\Users\\raulb\\OneDrive\\Escritorio\\GRADO SUPERIOR RAUL\\PROGRAMACION\\TEMA 6\\ENTREGABLES\\ConsoleInvadersRaul\\Enemigo2.cs",
+              "RelativeToolTip": "Enemigo2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-31T15:29:40.824Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
